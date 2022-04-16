@@ -4,7 +4,7 @@ Home
 <br>
 [Prototipo Front End Angular](https://www.figma.com/proto/rXCkNvFssyJli27I3wj5bI/Prototipo-Portfolio-Angular?node-id=1%3A2&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=1%3A2)
 <br>
-[Diagrama Entidad Relación](https://drive.google.com/file/d/1emxzmaL2KH5pEDZ6M6g0VC4HFXziUi3E/view?usp=sharing)
+[Diagrama Entidad Relación](https://drive.google.com/file/d/1nasgQUXagwGAo8kCXUe6qcHkcxevehzS/view?usp=sharing)
 <br>
-[Digrama de Clases](https://drive.google.com/file/d/1bQm-tOJoq9w14k6VCwSMGNYcTgQZ24Zb/view?usp=sharing)
+[Digrama de Clases](https://drive.google.com/file/d/1jfcbCK26q8T4weP__C7-Flp6MOG4kjVI/view?usp=sharing)
 
