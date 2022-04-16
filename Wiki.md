@@ -1,4 +1,3 @@
-Home
 
 [Prototipo Front End HTML](https://www.figma.com/proto/jj8P9WgvkHKqG1YRtjCOpR/Prototipo-Portfolio-HTML---CSS?node-id=1%3A2&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=1%3A2)
 <br>
